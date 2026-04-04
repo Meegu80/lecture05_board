@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { useEffect, useState } from "react";
 import styled from "styled-components";
 
@@ -30,7 +30,7 @@ function Home() {
         <Wrapper>
             <Header>
                 <Title>커뮤니티 게시판</Title>
-                <NewPostButton>글쓰기</NewPostButton>
+                <NewPostButton to="/write">글쓰기</NewPostButton>
             </Header>
             <PostList>
                 <ListHeader>
@@ -79,7 +79,7 @@ const Title = styled.h1`
     margin: 0;
 `;
 
-const NewPostButton = styled.button`
+const NewPostButton = styled(Link)`
     padding: 10px 20px;
     font-size: 16px;
     font-weight: 600;

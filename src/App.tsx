@@ -1,6 +1,7 @@
 import {BrowserRouter, Route, Routes} from "react-router";
 import Detail from "./Detail.tsx";
 import Home from "./Home.tsx";
+import Write from "./Write.tsx";
 
 const App = () => {
   
@@ -10,8 +11,8 @@ const App = () => {
             <BrowserRouter>
                 <Routes>
                     <Route path={"/detail/:id"} element={<Detail/>} />
+                    <Route path={"/write"} element={<Write/>} />
                     <Route path={"/"} element={<Home/>} />
-                    <Route/>
 
                 </Routes>
             </BrowserRouter>
